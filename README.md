@@ -295,21 +295,6 @@ Open `uml-diagrams/` in a browser to view:
 
 ---
 
-## Team Members
-
-| Name | Role |
-|---|---|
-| | |
-| | |
-
----
-
-## Screenshots
-
-> _Add screenshots here before final submission._
-
----
-
 ## License
 
 MIT License — Mini Project 2 submission.
